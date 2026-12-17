@@ -1,0 +1,6 @@
+{
+  "name": "One Hundred Seventeen",
+  "description": "An interactive typographic portrait woven from \"I'm sorry\" in 117 languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
